@@ -1,0 +1,9 @@
+check/
+data/
+submission/
+
+.vscode/
+.env
+
+*__pycache__/
+*.docx
